@@ -3,7 +3,7 @@ import { Link, createFileRoute, notFound } from "@tanstack/react-router";
 import { AdSlot } from "@/components/site/AdSlot";
 import { ArticleCard } from "@/components/site/ArticleCard";
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
-import { T, isCategory, isLang, type Category, type Lang } from "@/lib/i18n";
+import { T, isCategory, isLang, langAlternates, type Category, type Lang } from "@/lib/i18n";
 import { getCategoryData } from "@/lib/news.functions";
 
 type Search = { page?: number };
@@ -38,7 +38,10 @@ export const Route = createFileRoute("/$lang/category/$slug")({
         { property: "og:url", content: `https://new-sfeed.lovable.app/${lang}/category/${category}` },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [{ rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}/category/${category}` }],
+      links: [
+        { rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}/category/${category}` },
+        ...langAlternates((code) => `/${code}/category/${category}`),
+      ],
       scripts: [
         {
           type: "application/ld+json",

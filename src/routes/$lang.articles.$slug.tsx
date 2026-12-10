@@ -5,7 +5,7 @@ import { AdSlot } from "@/components/site/AdSlot";
 import { ArticleCard } from "@/components/site/ArticleCard";
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 import { GlobalScoreCallout } from "@/components/site/GlobalScoreCallout";
-import { T, formatDate, isLang, type Lang } from "@/lib/i18n";
+import { T, formatDate, isLang, LANG_META, type Lang } from "@/lib/i18n";
 import { getArticleData } from "@/lib/news.functions";
 
 // Renders markdown-style [label](url) links as <a> elements.
@@ -77,7 +77,14 @@ export const Route = createFileRoute("/$lang/articles/$slug")({
     }
     return {
       meta,
-      links: [{ rel: "canonical", href: url }],
+      links: [
+        { rel: "canonical", href: url },
+        // Articles exist in one language only (same slug in another language
+        // would 404), so the alternates are self + x-default only — never
+        // the language homepages the $lang layout used to emit here.
+        { rel: "alternate", hrefLang: LANG_META[lang].htmlLang, href: url },
+        { rel: "alternate", hrefLang: "x-default", href: url },
+      ],
       scripts: [
         {
           type: "application/ld+json",

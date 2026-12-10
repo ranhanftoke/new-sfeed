@@ -4,7 +4,7 @@ import { toast } from "sonner";
 import { z } from "zod";
 
 import { StaticPage } from "@/components/site/StaticPage";
-import { T, isLang, type Lang } from "@/lib/i18n";
+import { T, isLang, langAlternates, type Lang } from "@/lib/i18n";
 import { PAGES } from "@/lib/static-pages";
 
 /** Replace with your real inbox address. */
@@ -32,7 +32,10 @@ export const Route = createFileRoute("/$lang/contact")({
         { property: "og:url", content: `https://new-sfeed.lovable.app/${lang}/contact` },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [{ rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}/contact` }],
+      links: [
+        { rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}/contact` },
+        ...langAlternates((code) => `/${code}/contact`),
+      ],
     };
   },
   component: ContactPage,

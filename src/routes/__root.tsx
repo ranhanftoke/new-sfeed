@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
@@ -13,6 +14,7 @@ import { Toaster } from "../components/ui/sonner";
 
 import appCss from "../styles.css?url";
 import { initAnalytics, trackPageView } from "../lib/analytics";
+import { LANG_META, type Lang } from "../lib/i18n";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
@@ -110,9 +112,32 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   errorComponent: ErrorComponent,
 });
 
+// Document language for SSR: the article's own language on article pages
+// (its loader data wins over the URL prefix), otherwise the $lang route
+// param, otherwise English. This must match the client-side LangLayout
+// effect in $lang.tsx exactly, or hydration would overwrite the correct
+// SSR value. Previously <html lang="en"> was hardcoded, so Arabic and
+// Chinese pages were served to crawlers as English documents.
+function pageLangFromMatches(
+  matches: ReadonlyArray<{ loaderData?: unknown; params?: unknown }>,
+): Lang {
+  for (const m of matches) {
+    const article = (m.loaderData as { article?: { lang?: string } } | undefined)?.article;
+    if (article?.lang === "ar" || article?.lang === "en" || article?.lang === "zh") {
+      return article.lang;
+    }
+    const p = (m.params as { lang?: string } | undefined)?.lang;
+    if (p === "ar" || p === "en" || p === "zh") return p;
+  }
+  return "en";
+}
+
 function RootShell({ children }: { children: ReactNode }) {
+  const matches = useRouterState({ select: (s) => s.matches });
+  const lang = pageLangFromMatches(matches);
+  const meta = LANG_META[lang];
   return (
-    <html lang="en">
+    <html lang={meta.htmlLang} dir={meta.dir}>
       <head>
         <HeadContent />
       </head>

@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import { StaticPage } from "@/components/site/StaticPage";
-import { T, isLang, type Lang } from "@/lib/i18n";
+import { T, isLang, langAlternates, type Lang } from "@/lib/i18n";
 import { PAGES } from "@/lib/static-pages";
 
 export const Route = createFileRoute("/$lang/privacy")({
@@ -19,7 +19,10 @@ export const Route = createFileRoute("/$lang/privacy")({
         { property: "og:url", content: `https://new-sfeed.lovable.app/${lang}/privacy` },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [{ rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}/privacy` }],
+      links: [
+        { rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}/privacy` },
+        ...langAlternates((code) => `/${code}/privacy`),
+      ],
     };
   },
   component: PrivacyPage,

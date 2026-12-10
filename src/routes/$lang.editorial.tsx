@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import { StaticPage } from "@/components/site/StaticPage";
-import { T, isLang, type Lang } from "@/lib/i18n";
+import { T, isLang, langAlternates, type Lang } from "@/lib/i18n";
 import { PAGES } from "@/lib/static-pages";
 
 export const Route = createFileRoute("/$lang/editorial")({
@@ -19,7 +19,10 @@ export const Route = createFileRoute("/$lang/editorial")({
         { property: "og:url", content: `https://new-sfeed.lovable.app/${lang}/editorial` },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [{ rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}/editorial` }],
+      links: [
+        { rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}/editorial` },
+        ...langAlternates((code) => `/${code}/editorial`),
+      ],
     };
   },
   component: EditorialPage,

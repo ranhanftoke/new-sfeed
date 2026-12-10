@@ -5,11 +5,36 @@ export function isLang(value: string): value is Lang {
   return (LANGS as readonly string[]).includes(value);
 }
 
-export const LANG_META: Record<Lang, { label: string; htmlLang: string; dir: "ltr" | "rtl" }> = {
-  en: { label: "English", htmlLang: "en", dir: "ltr" },
-  ar: { label: "العربية", htmlLang: "ar", dir: "rtl" },
-  zh: { label: "中文", htmlLang: "zh-Hans", dir: "ltr" },
+export const LANG_META: Record<
+  Lang,
+  { label: string; htmlLang: string; ogLocale: string; dir: "ltr" | "rtl" }
+> = {
+  en: { label: "English", htmlLang: "en", ogLocale: "en_US", dir: "ltr" },
+  ar: { label: "العربية", htmlLang: "ar", ogLocale: "ar_AR", dir: "rtl" },
+  zh: { label: "中文", htmlLang: "zh-Hans", ogLocale: "zh_CN", dir: "ltr" },
 };
+
+/**
+ * hreflang alternates for a page that exists in every language at the same
+ * path shape (home, category, static pages). Articles exist in one language
+ * only, so they carry a self + x-default alternate instead.
+ */
+export function langAlternates(
+  pathForLang: (lang: Lang) => string,
+): { rel: "alternate"; hrefLang: string; href: string }[] {
+  return [
+    ...LANGS.map((code) => ({
+      rel: "alternate" as const,
+      hrefLang: LANG_META[code].htmlLang,
+      href: `https://new-sfeed.lovable.app${pathForLang(code)}`,
+    })),
+    {
+      rel: "alternate" as const,
+      hrefLang: "x-default",
+      href: `https://new-sfeed.lovable.app${pathForLang("en")}`,
+    },
+  ];
+}
 
 export const CATEGORIES = [
   "world",

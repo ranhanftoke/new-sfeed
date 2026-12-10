@@ -2,7 +2,7 @@ import { Link, createFileRoute } from "@tanstack/react-router";
 
 import { AdSlot } from "@/components/site/AdSlot";
 import { ArticleCard } from "@/components/site/ArticleCard";
-import { T, isLang, type Lang } from "@/lib/i18n";
+import { T, isLang, langAlternates, type Lang } from "@/lib/i18n";
 import { getHomeData } from "@/lib/news.functions";
 
 export const Route = createFileRoute("/$lang/")({
@@ -21,7 +21,10 @@ export const Route = createFileRoute("/$lang/")({
         { property: "og:url", content: `https://new-sfeed.lovable.app/${lang}` },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [{ rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}` }],
+      links: [
+        { rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}` },
+        ...langAlternates((code) => `/${code}`),
+      ],
       scripts: [
         {
           type: "application/ld+json",

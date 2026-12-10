@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { StickyAdSlot } from "@/components/site/AdSlot";
-import { LANGS, LANG_META, T, isLang, type Lang } from "@/lib/i18n";
+import { LANG_META, T, isLang, type Lang } from "@/lib/i18n";
 
 export const Route = createFileRoute("/$lang")({
   beforeLoad: ({ params }) => {
@@ -16,15 +16,8 @@ export const Route = createFileRoute("/$lang")({
       meta: [
         { name: "robots", content: "max-image-preview:large" },
         { property: "og:site_name", content: T[lang].siteName },
-        { property: "og:locale", content: LANG_META[lang].htmlLang },
-      ],
-      links: [
-        ...LANGS.map((code) => ({
-          rel: "alternate",
-          hrefLang: LANG_META[code].htmlLang,
-          href: `https://new-sfeed.lovable.app/${code}`,
-        })),
-        { rel: "alternate", hrefLang: "x-default", href: "https://new-sfeed.lovable.app/en" },
+        // og:locale uses ll_CC format (zh_CN), not the BCP47 htmlLang (zh-Hans).
+        { property: "og:locale", content: LANG_META[lang].ogLocale },
       ],
     };
   },
