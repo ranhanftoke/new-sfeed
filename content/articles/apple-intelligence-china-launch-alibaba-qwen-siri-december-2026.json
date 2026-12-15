@@ -1,0 +1,21 @@
+{
+  "slug": "apple-intelligence-china-launch-alibaba-qwen-siri-december-2026",
+  "title": "Apple智能在中国上线千问：Siri、写作工具与视觉智能首批功能落地，Siri AI仍缺席",
+  "summary": "苹果12月15日宣布Apple智能首批核心功能随iOS 27.3等系统更新在中国上线，Siri、写作工具和视觉智能可调用阿里巴巴千问，但Siri AI和下一代功能仍不在本次更新中。",
+  "content": "Apple智能在中国上线千问，结束了中国大陆用户长达两年多的等待。苹果中国12月15日在上海发布新闻稿宣布，Apple智能首批核心功能随iOS 27.3、iPadOS 27.3和macOS Golden Gate 27.3正式向中国用户推出，覆盖符合条件的iPhone、iPad和Mac。苹果同时与阿里巴巴合作，在Siri、写作工具和视觉智能的部分体验中加入千问支持，包括文本与图像理解功能。用户更新系统后即可使用首批功能，但苹果明确表示，本次更新不包含Siri AI，也不包含2026年全球开发者大会上宣布的其他下一代Apple智能功能。\n\n这条时间线拉得很长。网易数码梳理称，苹果2024年6月在全球开发者大会上首次公布Apple智能；MacRumors则指出，Apple智能在美国随iOS 18.1推出后，苹果一直无法在中国同步上线，直到与本地人工智能企业阿里巴巴合作并获得中国监管部门批准。网易数码还提到，苹果2026年10月31日曾宣布，中国大陆用户自11月4日起可通过iOS开发者测试版试用首批功能，但当时的公告只列出了iPhone的上线计划，其他平台的支持尚待审批。如今正式版一次覆盖三类设备，意味着iPad和Mac也走完了这一步。TechTimes援引路透社此前的报道称，该服务今年7月已通过中国国家互联网信息办公室的相关登记，阿里巴巴当时向路透社表示，千问将为iOS、iPadOS、macOS和visionOS上的功能提供支持。\n\n首批功能到底有哪些，苹果在[官方新闻稿](https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/)中列出了完整清单。实时翻译整合在信息、FaceTime通话和电话应用中，支持在特定语言之间交流；写作工具可以改写、校对和摘要文本；视觉智能通过iPhone摄像头即时了解周围的物体和场所；照片应用新增消除工具、自然语言搜索和用文字描述创建回忆影片；智绘表情可以根据文字描述生成专属表情符号。效率类功能还包括邮件应用的优先邮件、邮件摘要和智能回复，锁定屏幕上的通知摘要、首要通知和减少干扰专注模式，备忘录的音频转录摘要，以及通话转录文本摘要。Siri本身也变得更自然，用户可以输入文字与Siri对话，即使表述不够连贯，Siri也能理解意图并在连续对话中保持上下文。台湾《经济日报》统计称，国行版这次共有18项功能。\n\n千问在其中扮演什么角色，是这次上线最值得说清的一点。苹果强调，Apple智能由苹果自建的生成式模型驱动，千问是部分体验中的可选扩展，而不是整套系统的引擎。据[网易数码](https://www.163.com/digi/article/LE68A8JO001680P9.html)报道，用户可登录千问账户，也可选择通过Apple登录；在处理特定请求时，Siri能够接入千问，利用其知识储备协助作答，用户还可以针对照片以及包含PDF与演示文稿的文档提问。写作工具中新增的创作功能，则让用户直接在系统全局的写作工具里让千问从零开始创作原创内容。视觉智能同样可以调用千问的文本与图像理解能力。新浪的报道补充了启用方式：千问需要用户自己在设置中手动启用，每次向千问发送问题、照片或文档前，系统还会弹出许可提示，同意后才会发送。换句话说，请不请这个外援，决定权在用户手里。\n\n哪些设备能用，门槛划得很清楚。苹果公布的支持名单包括iPhone 16及后续机型、iPhone Duo、iPhone 15 Pro、iPhone 15 Pro Max和iPhone Air，iPad mini（A17 Pro）及后续机型、MacBook Neo（A18 Pro），以及配备M1及后续芯片的iPad和Mac；iPhone 15和15 Plus不在名单内。同时，Siri与设备语言都必须设置为英文或中文（简体）。面对面实时翻译对耳机也有要求：苹果脚注显示，该功能适用于AirPods 5、支持主动降噪的AirPods 4、AirPods Pro 2及后续机型，或AirPods Max 2，需安装最新固件并与启用Apple智能的iPhone配对。视觉智能则适用于所有启用Apple智能的iPhone机型，某些功能可能仅适用于部分语言或地区。\n\n缺席的部分同样重要。[MacRumors](https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/)指出，中国版Apple智能不包含Siri AI、Siri应用以及iOS 27中的较新Apple智能功能；TechTimes还提到，重新设计的健康应用在大陆同样不可用。也就是说，能读懂屏幕、跨应用办事的新一代Siri，国行用户还要继续等。环球商财网报道称，苹果首席执行官约翰·特努斯12月15日在微博发文，表示很高兴把Apple智能首批核心功能带给中国用户。这一表态与官方新闻稿同日出现，显示苹果把这次上线视为一个标志性节点，但它本质上仍是阶段性开放，而不是与海外版本完全对齐。\n\n放在中国手机人工智能竞争的背景下，这次上线的意义不止于补齐功能。海外版Siri的外部模型合作方与中国版不同，中国版选择阿里巴巴千问，等于把一个本土大模型放进了iPhone的系统入口。与此同时，本土厂商的系统级智能体之路并不平坦，本站此前报道了[豆包手机助手下线](https://new-sfeed.lovable.app/zh/articles/doubao-phone-assistant-system-agent-offline-nubia-december-2026)，努比亚两代机型的系统级智能体停服；而在模型一侧，[DeepSeek为最强模型设限](https://new-sfeed.lovable.app/zh/articles/deepseek-limits-open-source-strongest-models-december-2026)的动向也显示头部厂商的策略正在调整。苹果带着千问入场后，中国用户第一次能在国行iPhone上直接体验系统级人工智能，接下来要看的，是千问答得准不准、许可弹窗是否打扰，以及Siri AI何时能在中国落地。",
+  "link": "https://new-sfeed.lovable.app/zh/articles/apple-intelligence-china-launch-alibaba-qwen-siri-december-2026",
+  "source": "Global Wire",
+  "category": "technology",
+  "lang": "zh",
+  "publishedAt": "2026-12-15T19:10:57Z",
+  "publishedAtEstimated": false,
+  "image": "https://new-sfeed.lovable.app/images/apple-intelligence-china-launch-alibaba-qwen-siri-december-2026.jpg",
+  "tags": [
+    "Apple智能在中国上线千问",
+    "Apple智能",
+    "千问",
+    "阿里巴巴",
+    "Siri",
+    "iOS 27.3"
+  ]
+}
