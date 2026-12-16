@@ -1,0 +1,21 @@
+{
+  "slug": "doppel-150-million-series-d-1-25-billion-valuation-december-2026",
+  "title": "Doppel完成1.5亿美元D轮融资：估值12.5亿美元，押注同时防御员工与AI智能体的钓鱼攻击",
+  "summary": "Doppel完成1.5亿美元D轮融资，估值升至12.5亿美元，累计筹资2.74亿美元。公司计划扩展多渠道社会工程防御，并把保护对象从员工延伸到拥有系统权限的AI智能体。",
+  "content": "Doppel完成1.5亿美元D轮融资，估值升至12.5亿美元。这家总部位于旧金山、主打“智能体式社会工程防御”的网络安全初创公司12月15日宣布，本轮融资由9Yards Capital领投，且认购超出原定规模。融资完成后，Doppel累计筹资达到2.74亿美元。9Yards Capital联合创始人兼管理合伙人David Fisher将以董事会观察员身份加入公司。据[SiliconANGLE报道](https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/)，新投资者还包括Sony Innovation Fund、1789 Capital、Demeter Group、Sequel以及DoorDash联合创始人Andy Fang；公司称另有70多名职业运动员参与投资。\n\n这笔融资最值得注意的，不只是金额，而是Doppel试图把防御对象从“员工”扩展到“AI智能体”。过去的网络钓鱼通常是一封可疑邮件；如今，一次攻击可以同时冒充首席执行官、搭建窃取凭证的仿冒网站，再用深度伪造语音致电财务负责人，要求其汇款。攻击还会经短信、付费广告、WhatsApp和Telegram消息以及虚假通话同步推进。Doppel联合创始人兼首席技术官Rahul Madduluri表示，当AI智能体获得更多系统访问权和决策权限后，它们会成为越来越有价值的攻击目标，下一代社会工程攻击不会区分人类与AI智能体，因此防御体系必须同时保护两者。这一判断把融资新闻与企业正在部署智能体的现实连接起来：能读取邮件、调用工具和执行流程的软件，同样可能被诱导泄露数据或完成未经授权的操作。\n\nDoppel成立于2022年，由Kevin Tian与Rahul Madduluri创办，其平台由三部分组成。第一部分是数字风险保护，用于发现冒充品牌或高管的活动，并自动下线相关网站、账号等攻击基础设施。第二部分是电子邮件安全，系统调查收件箱中的威胁，并追溯到发送威胁的基础设施，力求让同一团伙无法简单更换目标后重复使用。第三部分是人员风险管理，通过模拟真实威胁的攻击测试员工和AI智能体，找出谁更容易点击链接、披露凭证或服从虚假指令。据[SecurityWeek报道](https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/)，三项产品运行在同一平台上，公司称其“自我修复型智能体”会分析每一次被识别的攻击，并实时更新检测逻辑。Doppel还使用Claude提供网络防御，并已于12月9日登陆Claude Marketplace。\n\n从融资节奏看，Doppel的估值在一年多时间里快速上升。公司2025年5月完成3500万美元B轮融资，2025年11月又完成7000万美元C轮融资，当时估值超过6亿美元；如今D轮把估值推高到12.5亿美元，约为一年前的两倍。老投资者Bessemer Venture Partners、Andreessen Horowitz、South Park Commons、Sozo Ventures、Strategic Cyber Ventures、NTT Docomo Ventures、MUFG Innovation Partners、Amex Ventures和Aurum Partners也参与了本轮。公司计划把新资金用于把保护扩展到更多攻击渠道、推进其智能体式网络防御系统，并在美国、欧洲和亚太地区招聘。换句话说，这笔钱既要买产品覆盖面，也要买国际销售与支持能力。\n\n不过，读者也应看到公告没有披露的部分。Doppel没有公布收入、年度经常性收入、客户数量或本轮融资的具体交割日期，因此12.5亿美元估值目前主要反映投资者需求，而不是可由公开财务数据验证的经营规模。公司所说的“需求增长”同样来自其自身公告，并非独立测量的网络安全支出趋势。另一个未解问题是效果如何衡量：自动下线了多少冒充页面、平均用时多久、误报率多高，以及模拟攻击是否真的降低了真实事件中的凭证泄露，公告均未给出可比较数字。对于考虑采购此类平台的企业，这些指标比估值更能说明产品是否有效。\n\n这轮融资仍释放出一个清晰信号：网络安全预算正从单纯拦截恶意软件，转向识别“信任被滥用”的全过程。攻击者不再只需要突破防火墙，只要能让员工或AI智能体相信一个虚假身份，就可能绕过许多传统控制。Global Wire此前报道的[Anthropic、OpenAI与Meta揭露Skala俄罗斯招募网络](https://new-sfeed.lovable.app/zh/articles/anthropic-openai-meta-skala-russian-recruitment-foreign-fighters-december-2026)显示，AI服务本身也正被用于招募和欺骗；Doppel的押注则是把同样的智能体能力用于反制。接下来真正需要验证的，不是它能否再融一轮，而是当攻击同时针对人和机器时，它的平台能否在汇款、凭证泄露或数据外流发生之前切断整条攻击链。",
+  "link": "https://new-sfeed.lovable.app/zh/articles/doppel-150-million-series-d-1-25-billion-valuation-december-2026",
+  "source": "Global Wire",
+  "category": "technology",
+  "lang": "zh",
+  "publishedAt": "2026-12-16T11:11:31Z",
+  "publishedAtEstimated": false,
+  "image": "https://new-sfeed.lovable.app/images/doppel-150-million-series-d-1-25-billion-valuation-december-2026.jpg",
+  "tags": [
+    "Doppel完成1.5亿美元D轮融资",
+    "Doppel估值12.5亿美元",
+    "AI智能体安全",
+    "社会工程防御",
+    "网络钓鱼",
+    "9Yards Capital"
+  ]
+}
