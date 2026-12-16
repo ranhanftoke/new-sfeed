@@ -1,0 +1,21 @@
+{
+  "slug": "anthropic-openai-meta-skala-russian-recruitment-foreign-fighters-december-2026",
+  "title": "Anthropic、OpenAI与Meta揭露Skala俄罗斯招募网络：以非战斗岗位诱骗外国男子赴俄，15人已抵达",
+  "summary": "Anthropic、OpenAI与Meta12月15日首次联合披露，莫斯科软件公司Skala被指利用AI工具和社交媒体，以司机、技术员等非战斗岗位和高额签约金诱骗至少20个国家的男子赴俄，真实目的据称是编入前线部队；三家公司已封禁相关账户，Skala否认指控。",
+  "content": "Anthropic、OpenAI与Meta揭露Skala俄罗斯招募网络，成为三家美国科技公司首次联合公开披露的一起跨平台欺诈行动。12月15日，三家公司在协调发布的报告中表示，一个以莫斯科为基地的网络利用人工智能工具和社交媒体，以非战斗岗位和高额报酬为诱饵，招募外国男子前往俄罗斯，而其真实目的据称是让这些人在抵达后作为前线士兵入伍。据路透社报道，这也是Anthropic、OpenAI与Meta第一次以这种方式共同揭露同一行动；三家公司均已封禁或暂停相关账户，并称已与同行、研究人员及有关部门分享情报。\n\n被点名的公司是莫斯科注册的软件企业Skala Technologies。Anthropic以“高度确信”评估称，该公司开发并管理了这套招募行动，并将其编号为GTG-23003；OpenAI也作出相同归因。Anthropic称，团队至少有52人，其中约30名受薪员工分布在莫斯科五处办公室，OpenAI的估计则约为50人，并提到莫斯科与拉杜日内两地。Skala向路透社回应称，它是一家在俄罗斯法律框架内运营的商业软件开发公司，遵守所有适用法律，并否认参与雇佣兵活动或欺诈。这一否认与三家公司的指控形成直接对立，目前公开材料中没有俄罗斯当局对该公司的调查结论。\n\n招募话术针对的是经济脆弱的求职者。报告称，广告出现在至少20个国家，主要在非洲，也涉及亚洲和南美洲，被点名的国家包括津巴布韦、斯威士兰、刚果民主共和国、博茨瓦纳和厄瓜多尔，阿纳多卢通讯社的汇总还提到布隆迪、塞拉利昂、也门、马拉维、马达加斯加和苏丹。职位被包装成司机、水管工和技术员等非战斗岗位，承诺1万至1.8万美元的一次性签约金、每月2500至3000美元工资、机票与签证费用，甚至获得俄罗斯公民身份的路径。Anthropic在报告中写道，记录显示招募方从未打算全额支付一次性款项，招募对象抵达俄罗斯后本应被编入前线部队。半岛电视台援引同一报告称，至少61名男子被办理签证手续，15人有前往俄罗斯的记录，其中1人被记录为已完成入伍。\n\n三家公司公布的数字看似矛盾，实则统计口径不同，读者需要分开看。OpenAI称，该网络自称获得超过7万条招募线索，但自2025年以来实际签下的招募对象只有约70人，转化率极低。Anthropic的数字只覆盖2026年9月一个月：约190人进入招募流程，61人办理签证，15人抵达俄罗斯，1人完成入伍。Meta则没有给出人数，只说明它从Facebook、Instagram、WhatsApp和Threads上移除了该网络，理由是违反真实性与人口剥削政策。把三组数字相加会得出错误结论，因为它们覆盖的时间段和平台并不相同。\n\n这套行动的技术规模是报告最引人注目的部分。OpenAI称其基础设施横跨60多个平台，使用约10种人工智能模型和工具，包括Codex、Claude、Grok、Gemma、Qwen和Cursor，用途从文案、翻译到编程和聊天自动化，并称这是其迄今见过的“技术上最复杂”的欺诈性跨平台布局。Anthropic称，Claude充当了行动的“后台办公室”：运营者用它搭建和维护自托管的客户数据库，追踪每名招募对象从看到广告到抵达俄罗斯的全过程，还用它起草英文、法文和西班牙文话术、规划旅行路线、制作工资表和业绩仪表盘。更值得警惕的是，运营者还开发了名为OneClickVisa的手机应用，据Anthropic称可监控招募对象的位置并访问其通话记录和短信；8月前后，行动又更名为ReloCare，并投放广告把新品牌包装成独立的合法企业。据Anthropic估计，该网络每向俄罗斯输送一人，可收取240万至340万卢布，约合2.9万至4.15万美元。\n\n检测为何耗时数月，报告给出了坦率解释。Meta称它早在2026年初就发现并开始移除相关活动，Anthropic的自动系统则在9月标记了一个Claude账户，随后威胁情报团队才发现这只是至少12个账户之一。Anthropic承认，单看一条提示词时，该行动在Claude上的大多数活动看起来就像一家小型软件公司的日常工作。这正是三家公司强调联合披露的原因：Anthropic在声明中说，没有任何一家公司能看清整个行动的范围，单独封禁账户不足以阻止这类网络。这一判断也与两家公司此前在加密议题上的罕见联名呼应，[OpenAI与Anthropic曾联名警告人工智能已找出网络加密的数学弱点](https://new-sfeed.lovable.app/zh/articles/openai-anthropic-joint-statement-encryption-weaknesses-december-2026)。\n\n此事发生的背景是俄罗斯兵源压力持续。半岛电视台援引俄罗斯联邦安全会议副主席梅德韦杰夫本月早些时候的话称，2026年有超过39.2万人签署军事服役合同，低于上一年的近42.3万人。基辅战俘待遇协调总部则称，自2022年全面入侵乌克兰以来，俄罗斯已从151个国家招募超过4.5万名外国人；这一数字来自乌克兰官方机构，莫斯科未予证实。外国招募的规模与战场消耗之间的关系，也可对照[北约盟国承诺出资超100亿美元为乌克兰采购美国武器](https://new-sfeed.lovable.app/zh/articles/nato-allies-10-billion-us-weapons-ukraine-november-2026)的报道理解。需要强调的是，三家公司披露的是其平台上观察到的活动，15名抵达俄罗斯者的最终命运——是否全部被送往前线——目前没有独立核实。\n\n对求职者而言，这起案件的教训具体而直接：以签证和搬迁机构名义出现、承诺远高于当地工资的非战斗岗位，并要求安装追踪应用的招聘信息，正是报告描述的欺诈特征。OpenAI调查人员本·尼莫称，这是一项“欺骗人们、让他们面临生命危险”的行动；Anthropic威胁研究人员理查德·恩加米塔则警告，随着人工智能模型能力提升，新的滥用手法还会出现。完整的原始披露可参阅[路透社的报道](https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/)。三家公司表示已封禁相关账户，但该网络是否会在其他平台重组，仍是接下来需要观察的问题。",
+  "link": "https://new-sfeed.lovable.app/zh/articles/anthropic-openai-meta-skala-russian-recruitment-foreign-fighters-december-2026",
+  "source": "Global Wire",
+  "category": "technology",
+  "lang": "zh",
+  "publishedAt": "2026-12-16T08:11:54Z",
+  "publishedAtEstimated": false,
+  "image": "https://new-sfeed.lovable.app/images/anthropic-openai-meta-skala-russian-recruitment-foreign-fighters-december-2026.jpg",
+  "tags": [
+    "Anthropic、OpenAI与Meta揭露Skala俄罗斯招募网络",
+    "Skala Technologies",
+    "俄罗斯招募外国士兵",
+    "人工智能滥用",
+    "俄乌战争",
+    "OneClickVisa"
+  ]
+}
