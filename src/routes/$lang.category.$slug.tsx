@@ -22,12 +22,20 @@ export const Route = createFileRoute("/$lang/category/$slug")({
     getCategoryData({
       data: { lang: params.lang, category: params.slug, page: deps.page },
     }),
-  head: ({ params }) => {
+  head: ({ params, loaderData }) => {
     const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
     const category = (isCategory(params.slug) ? params.slug : "world") as Category;
     const t = T[lang];
     const title = `${t.categories[category]} — ${t.siteName}`;
     const description = `${t.categories[category]}: ${t.siteDescription}`;
+    const links = [
+      { rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}/category/${category}` },
+      ...langAlternates((code) => `/${code}/category/${category}`),
+    ];
+    const firstImage = loaderData?.articles[0]?.image;
+    if (firstImage?.startsWith("https://")) {
+      links.push({ rel: "preload", as: "image", href: firstImage, fetchpriority: "high" });
+    }
     return {
       meta: [
         { title },
@@ -38,10 +46,7 @@ export const Route = createFileRoute("/$lang/category/$slug")({
         { property: "og:url", content: `https://new-sfeed.lovable.app/${lang}/category/${category}` },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [
-        { rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}/category/${category}` },
-        ...langAlternates((code) => `/${code}/category/${category}`),
-      ],
+      links,
       scripts: [
         {
           type: "application/ld+json",
@@ -80,8 +85,13 @@ function CategoryPage() {
           <p className="py-16 text-center text-muted-foreground">{t.emptyFeed}</p>
         ) : (
           <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {data.articles.map((article) => (
-              <ArticleCard key={article.slug} article={article} lang={lang} />
+            {data.articles.map((article, index) => (
+              <ArticleCard
+                key={article.slug}
+                article={article}
+                lang={lang}
+                prioritizeImage={index === 0}
+              />
             ))}
           </div>
         )}

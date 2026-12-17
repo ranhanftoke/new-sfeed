@@ -7,10 +7,22 @@ import { getHomeData } from "@/lib/news.functions";
 
 export const Route = createFileRoute("/$lang/")({
   loader: ({ params }) => getHomeData({ data: { lang: params.lang } }),
-  head: ({ params }) => {
+  head: ({ params, loaderData }) => {
     const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
     const t = T[lang];
     const title = `${t.siteName} — ${t.tagline}`;
+    const links = [
+      { rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}` },
+      ...langAlternates((code) => `/${code}`),
+    ];
+    if (loaderData?.lead?.image?.startsWith("https://")) {
+      links.push({
+        rel: "preload",
+        as: "image",
+        href: loaderData.lead.image,
+        fetchpriority: "high",
+      });
+    }
     return {
       meta: [
         { title },
@@ -21,10 +33,7 @@ export const Route = createFileRoute("/$lang/")({
         { property: "og:url", content: `https://new-sfeed.lovable.app/${lang}` },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [
-        { rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}` },
-        ...langAlternates((code) => `/${code}`),
-      ],
+      links,
       scripts: [
         {
           type: "application/ld+json",

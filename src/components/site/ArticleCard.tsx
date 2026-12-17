@@ -5,7 +5,17 @@ import { T, relativeTime, type Lang } from "@/lib/i18n";
 import type { ArticleCardData } from "@/lib/news-types";
 import { cn } from "@/lib/utils";
 
-function CardImage({ article, isLead, lang }: { article: ArticleCardData; isLead: boolean; lang: Lang }) {
+function CardImage({
+  article,
+  isLead,
+  lang,
+  prioritizeImage,
+}: {
+  article: ArticleCardData;
+  isLead: boolean;
+  lang: Lang;
+  prioritizeImage: boolean;
+}) {
   const [failed, setFailed] = useState(false);
   const show = article.image && !failed;
   return (
@@ -19,7 +29,8 @@ function CardImage({ article, isLead, lang }: { article: ArticleCardData; isLead
         <img
           src={article.image!}
           alt={article.title}
-          loading={isLead ? "eager" : "lazy"}
+          loading={isLead || prioritizeImage ? "eager" : "lazy"}
+          fetchPriority={isLead || prioritizeImage ? "high" : "auto"}
           decoding="async"
           referrerPolicy="no-referrer"
           width={isLead ? 1200 : 640}
@@ -41,10 +52,12 @@ export function ArticleCard({
   article,
   lang,
   variant = "default",
+  prioritizeImage = false,
 }: {
   article: ArticleCardData;
   lang: Lang;
   variant?: "default" | "lead" | "compact";
+  prioritizeImage?: boolean;
 }) {
   const t = T[lang];
   const time = (
@@ -71,7 +84,7 @@ export function ArticleCard({
   return (
     <article className={cn("group flex flex-col", isLead ? "gap-4" : "gap-3 border-b border-border pb-5")}>
       <Link to="/$lang/articles/$slug" params={{ lang, slug: article.slug }} className="flex flex-col gap-3">
-        <CardImage article={article} isLead={isLead} lang={lang} />
+        <CardImage article={article} isLead={isLead} lang={lang} prioritizeImage={prioritizeImage} />
         <div>
           <span className="eyebrow text-primary">{isLead ? t.breaking : t.categories[article.category]}</span>
           <h2

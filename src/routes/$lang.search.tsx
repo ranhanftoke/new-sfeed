@@ -10,9 +10,10 @@ export const Route = createFileRoute("/$lang/search")({
   }),
   loaderDeps: ({ search }) => ({ q: search.q }),
   loader: ({ params, deps }) => searchArticles({ data: { lang: params.lang, q: deps.q } }),
-  head: ({ params }) => {
+  head: ({ params, loaderData }) => {
     const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
     const t = T[lang];
+    const firstImage = loaderData?.[0]?.image;
     return {
       meta: [
         { title: `${t.searchResults} — ${t.siteName}` },
@@ -21,6 +22,9 @@ export const Route = createFileRoute("/$lang/search")({
         { property: "og:title", content: `${t.searchResults} — ${t.siteName}` },
         { property: "og:description", content: t.siteDescription },
       ],
+      links: firstImage?.startsWith("https://")
+        ? [{ rel: "preload", as: "image", href: firstImage, fetchpriority: "high" }]
+        : [],
     };
   },
   errorComponent: () => <p className="py-10 text-center text-muted-foreground">—</p>,
@@ -44,8 +48,13 @@ function SearchPage() {
         <p className="py-16 text-center text-muted-foreground">{t.noResults}</p>
       ) : (
         <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {results.map((article) => (
-            <ArticleCard key={article.slug} article={article} lang={lang} />
+          {results.map((article, index) => (
+            <ArticleCard
+              key={article.slug}
+              article={article}
+              lang={lang}
+              prioritizeImage={index === 0}
+            />
           ))}
         </div>
       )}

@@ -16,16 +16,16 @@ function isValidArticle(value: unknown): value is Article {
   if (!value || typeof value !== "object") return false;
   const a = value as Record<string, unknown>;
   return (
-    typeof a.slug === "string" &&
-    a.slug.length > 0 &&
-    typeof a.title === "string" &&
-    typeof a.summary === "string" &&
-    typeof a.content === "string" &&
-    typeof a.link === "string" &&
-    typeof a.source === "string" &&
-    typeof a.category === "string" &&
-    typeof a.lang === "string" &&
-    typeof a.publishedAt === "string"
+    typeof a["slug"] === "string" &&
+    a["slug"].length > 0 &&
+    typeof a["title"] === "string" &&
+    typeof a["summary"] === "string" &&
+    typeof a["content"] === "string" &&
+    typeof a["link"] === "string" &&
+    typeof a["source"] === "string" &&
+    typeof a["category"] === "string" &&
+    typeof a["lang"] === "string" &&
+    typeof a["publishedAt"] === "string"
   );
 }
 
@@ -35,8 +35,8 @@ const ALL: Article[] = Object.values(modules)
   .map((a) => ({
     ...a,
     publishedAtEstimated: false,
-    image: typeof a.image === "string" ? a.image : null,
-    tags: Array.isArray(a.tags) ? (a.tags as string[]) : [],
+    image: typeof a["image"] === "string" ? a["image"] : null,
+    tags: Array.isArray(a["tags"]) ? (a["tags"] as string[]) : [],
   }));
 
 /** Original articles for a language, newest first. */

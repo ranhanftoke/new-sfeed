@@ -27,13 +27,13 @@ function loadServiceAccount(): ServiceAccount {
   } catch {
     throw new Error("INDEX env var is not valid JSON");
   }
-  if (!parsed.client_email || !parsed.private_key) {
+  if (!parsed["client_email"] || !parsed["private_key"]) {
     throw new Error("INDEX env var is not a valid service-account JSON");
   }
   return {
-    client_email: parsed.client_email,
-    private_key: parsed.private_key,
-    token_uri: parsed.token_uri || "https://oauth2.googleapis.com/token",
+    client_email: parsed["client_email"],
+    private_key: parsed["private_key"],
+    token_uri: parsed["token_uri"] || "https://oauth2.googleapis.com/token",
   };
 }
 

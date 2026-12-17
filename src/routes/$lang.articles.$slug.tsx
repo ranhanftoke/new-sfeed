@@ -79,6 +79,9 @@ export const Route = createFileRoute("/$lang/articles/$slug")({
       meta,
       links: [
         { rel: "canonical", href: url },
+        ...(article.image?.startsWith("https://")
+          ? [{ rel: "preload", as: "image", href: article.image, fetchpriority: "high" }]
+          : []),
         // Articles exist in one language only (same slug in another language
         // would 404), so the alternates are self + x-default only — never
         // the language homepages the $lang layout used to emit here.
@@ -167,6 +170,8 @@ function ArticlePage() {
             <img
               src={article.image}
               alt={article.title}
+              loading="eager"
+              fetchPriority="high"
               width={1200}
               height={675}
               decoding="async"

@@ -29,7 +29,7 @@ export const Route = createFileRoute("/api/indexing")({
   server: {
     handlers: {
       POST: async ({ request }: { request: Request }) => {
-        const expected = process.env.INDEXING_ROUTE_SECRET || "";
+        const expected = process.env["INDEXING_ROUTE_SECRET"] || "";
         if (!expected) {
           return json(500, { ok: false, error: "indexing not configured" });
         }

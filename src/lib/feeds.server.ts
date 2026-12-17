@@ -239,7 +239,9 @@ function dateOf(item: Record<string, unknown>): { publishedAt: string; estimated
 
 async function fetchFeed(url: string, lang: Lang, category: Category): Promise<Article[]> {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 8000);
+  // Keep a slow upstream feed from holding the first server-rendered page open.
+  // Other feeds and the bundled article archive still provide results if one stalls.
+  const timer = setTimeout(() => controller.abort(), 1800);
   try {
     const res = await fetch(url, {
       signal: controller.signal,
