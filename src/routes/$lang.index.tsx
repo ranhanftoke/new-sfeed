@@ -15,7 +15,7 @@ export const Route = createFileRoute("/$lang/")({
       { rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}` },
       ...langAlternates((code) => `/${code}`),
     ];
-    if (loaderData?.lead?.image?.startsWith("https://")) {
+    if (loaderData?.lead?.image) {
       links.push({
         rel: "preload",
         as: "image",

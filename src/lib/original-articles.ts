@@ -1,3 +1,4 @@
+import { normalizeOwnImage } from "./image-url";
 import type { Article } from "./news-types";
 
 /**
@@ -8,6 +9,8 @@ import type { Article } from "./news-types";
  * (no runtime filesystem reads). The hourly publisher writes a new file
  * per article; the next deploy picks it up.
  */
+
+
 const modules = import.meta.glob("../../content/articles/*.json", {
   eager: true,
 }) as Record<string, { default: unknown }>;
@@ -35,7 +38,7 @@ const ALL: Article[] = Object.values(modules)
   .map((a) => ({
     ...a,
     publishedAtEstimated: false,
-    image: typeof a["image"] === "string" ? a["image"] : null,
+    image: normalizeOwnImage(typeof a["image"] === "string" ? a["image"] : null),
     tags: Array.isArray(a["tags"]) ? (a["tags"] as string[]) : [],
   }));
 

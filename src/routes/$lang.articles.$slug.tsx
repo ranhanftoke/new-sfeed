@@ -7,6 +7,7 @@ import { Breadcrumbs, breadcrumbJsonLd } from "@/components/site/Breadcrumbs";
 import { GlobalScoreCallout } from "@/components/site/GlobalScoreCallout";
 import { T, formatDate, isLang, LANG_META, type Lang } from "@/lib/i18n";
 import { getArticleData } from "@/lib/news.functions";
+import { absoluteImageUrl } from "@/lib/image-url";
 
 // Renders markdown-style [label](url) links as <a> elements.
 // Only http(s) URLs become links; anything else stays plain text.
@@ -69,17 +70,18 @@ export const Route = createFileRoute("/$lang/articles/$slug")({
       { property: "article:published_time", content: article.publishedAt },
       { name: "twitter:card", content: "summary_large_image" },
     ];
-    if (article.image?.startsWith("https://")) {
+    const ogImage = absoluteImageUrl(article.image);
+    if (ogImage) {
       meta.push(
-        { property: "og:image", content: article.image },
-        { name: "twitter:image", content: article.image },
+        { property: "og:image", content: ogImage },
+        { name: "twitter:image", content: ogImage },
       );
     }
     return {
       meta,
       links: [
         { rel: "canonical", href: url },
-        ...(article.image?.startsWith("https://")
+        ...(article.image
           ? [{ rel: "preload", as: "image", href: article.image, fetchpriority: "high" }]
           : []),
         // Articles exist in one language only (same slug in another language
@@ -111,7 +113,7 @@ export const Route = createFileRoute("/$lang/articles/$slug")({
             inLanguage: lang,
             articleSection: t.categories[article.category],
             keywords: article.tags.join(", "),
-            image: article.image ? [article.image] : undefined,
+            image: ogImage ? [ogImage] : undefined,
             publisher: { "@type": "Organization", name: t.siteName },
             author: { "@type": "Organization", name: article.source },
             ...(article.source === "Global Wire"
