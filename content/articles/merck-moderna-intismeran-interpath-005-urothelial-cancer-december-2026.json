@@ -1,0 +1,21 @@
+{
+  "slug": "merck-moderna-intismeran-interpath-005-urothelial-cancer-december-2026",
+  "title": "默克与Moderna的intismeran联合Keytruda尿路上皮癌试验达到扩展标准",
+  "summary": "默克与Moderna宣布，intismeran联合Keytruda用于根治性切除后高危肌层浸润性尿路上皮癌的II期INTerpath-005试验，在预设中期分析中达到无病生存期疗效门槛，支持扩大临床项目；但两家公司未公布具体数据，最终分析仍待完成。",
+  "content": "默克与Moderna的intismeran联合Keytruda尿路上皮癌试验迈过了关键一关。两家公司12月17日宣布，II期INTerpath-005试验已经达到支持扩大临床项目的标准，研究将继续推进到最终分析阶段。这项试验评估的是根治性切除术后、病理分期为高危的肌层浸润性尿路上皮癌患者，在术后辅助治疗中接受个性化mRNA新抗原疗法intismeran autogene联合默克抗PD-1药物Keytruda（帕博利珠单抗），与单用Keytruda相比能否更久地阻止癌症复发。据[默克公司新闻稿](https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/)介绍，这次中期分析是方案预先设定的行政性分析，目的只是为是否扩大项目提供决策依据，并不做正式统计学检验；在这个节点上，联合治疗达到了预设的无病生存期（DFS）中期疗效门槛，DFS正是该队列的主要终点。\n\n先把这句话的分量说清楚：达到门槛不等于已经证明有效。据[BioPharm International报道](https://www.biopharminternational.com/view/intismeran-pembrolizumab-bladder-cancer-merck-moderna)，两家公司没有公布DFS的具体数字、风险比或置信区间，也没有公布总生存期数据，相关结果尚未经过同行评审，也未在医学会议上报告；最终分析时DFS才会按照统计分析计划接受正式检验，结果仍可能变化。换句话说，这是一张继续往前走的通行证，而不是疗效已经坐实的结论。安全性方面，默克表示intismeran与Keytruda在本试验中的安全特征与此前联合用药研究一致，没有观察到新的安全信号。\n\n试验设计本身并不复杂，但细节值得交代。INTerpath-005是一项多队列I/II期试验，登记号为NCT06305767。随机辅助治疗队列共纳入210名患者，按1比1分配：一组每三周接受一次1毫克intismeran、最多九剂，同时每六周接受400毫克Keytruda、最多九个周期；另一组接受安慰剂加Keytruda，总治疗时长最长约一年。主要终点DFS由研究者评估，定义为从随机分组到疾病复发或任何原因死亡的时间；次要终点包括总生存期、无远处转移生存期和安全性。此外还有一个单臂围手术期队列，评估intismeran联合Keytruda与维恩妥尤单抗（enfortumab vedotin）用于肌层浸润性膀胱癌。据[Urology Times报道](https://www.urologytimes.com/view/intismeran-plus-pembrolizumab-meets-interim-efficacy-threshold-in-high-risk-muscle-invasive-urothelial-cancer)，入组患者需经组织学确诊为尿路上皮癌，ECOG体能状态评分为0至2；辅助队列中未接受顺铂为基础新辅助化疗的患者，还需被判定为不适合顺铂治疗。\n\nintismeran的原理是这条新闻真正的看点。它不是一种所有人用同一配方的现成药物，而是根据每位患者肿瘤样本量身设计的个体化新抗原疗法：研究人员从患者肿瘤DNA与正常DNA中找出其癌症独有的突变特征，挑选新抗原，制成一段编码最多34种新抗原的合成mRNA。注射后，这段mRNA编码的序列在体内被翻译并呈递给免疫系统，目标是训练T细胞识别并攻击带有相同标记的癌细胞。默克称其为潜在同类首创的在研疗法。Keytruda则从另一端发力，通过阻断PD-1通路解除免疫系统的一道刹车。两者的组合逻辑是：一个负责把敌人的画像递到免疫系统手里，一个负责让免疫系统有力气动手。\n\n为什么膀胱癌值得这样投入？据默克援引的数据，膀胱癌是全球第八常见癌症，每年新确诊超过63.5万人；美国预计2026年新发病例超过8.4万例、死亡超过1.7万例。约四分之一新确诊膀胱癌属于肌层浸润性，即癌细胞已长入或穿透膀胱壁肌层，侵袭性明显更强。根治性膀胱切除术加围手术期顺铂化疗一直是标准治疗，但即便如此，接受手术的患者中约一半会在五年内复发。术后辅助治疗要解决的，正是这批看似切干净了、却仍可能在体内留下微小残留病灶的患者——这也是默克研究实验室总裁李典（Dean Y. Li）强调的场景：手术之后的目标是防止复发，让更多患者更久地保持无癌状态。\n\n对两家公司而言，这次结果的意义在于它第一次把信号带出了黑色素瘤。李典在新闻稿中表示，黑色素瘤试验为整个临床开发项目奠定了基础，INTerpath-005在高危肌层浸润性尿路上皮癌中的结果是又一个令人鼓舞的步骤，让公司更有信心评估把项目扩大到包括新瘤种在内的更多适应症。Moderna首席执行官斯特凡·班塞尔（Stéphane Bancel）则表示，这是首次在另一个瘤种中看到支持intismeran联合Keytruda潜力的II期分析，膀胱癌的结果强化了公司对个体化mRNA疗法的信念——围绕每位患者肿瘤的独特生物学特征来设计治疗。两人的表态都留了余地：用的是“潜力”和“信心”，而不是疗效已经确立。\n\n把视野拉宽，INTerpath项目目前共有九项II期和III期试验，覆盖黑色素瘤、非小细胞肺癌、膀胱癌和肾细胞癌，评估intismeran与Keytruda及其他抗癌疗法联用或单用的安全性和疗效。在膀胱癌领域，除了INTerpath-005，两家公司还在II期INTerpath-011试验（NCT06833073）中评估intismeran联合卡介苗（BCG）对比单用BCG，用于高危非肌层浸润性膀胱癌。也就是说，膀胱癌内部同时布了两条线：一条针对已切除的高危肌层浸润性疾病，一条针对尚未侵入肌层的高危疾病，覆盖了术后防复发与保膀胱治疗两个完全不同的临床问题。\n\n接下来要看什么？第一是最终分析的正式DFS检验，以及届时是否公布风险比等具体数字；第二是总生存期等次要终点能否跟上；第三是项目扩大的具体形态——是否新增队列、是否进入III期、是否扩展到新的瘤种，新闻稿都没有给出时间表。对患者和医生来说，在这些答案出现之前，intismeran仍是研究性疗法，不能替代现有标准治疗。个性化mRNA癌症疗法此前最受关注的证据来自黑色素瘤，如今在尿路上皮癌拿到继续推进的资格，说明这条技术路线至少在第二个瘤种上没有熄火；但从中期门槛到真正改变临床实践，中间还隔着最终分析、同行评审和监管审评三道关。全球通讯此前报道的[中国国家太空安全应急处置控制中心挂牌运行](https://new-sfeed.lovable.app/zh/articles/china-space-safety-emergency-center-space-object-surveillance-december-2026)与[海南免签新增20国](https://new-sfeed.lovable.app/zh/articles/hainan-visa-free-20-more-countries-81-december-2026)是另外两条近期动态，与本文无关，仅供延伸阅读。",
+  "link": "https://new-sfeed.lovable.app/zh/articles/merck-moderna-intismeran-interpath-005-urothelial-cancer-december-2026",
+  "source": "Global Wire",
+  "category": "science",
+  "lang": "zh",
+  "publishedAt": "2026-12-18T09:12:07Z",
+  "publishedAtEstimated": false,
+  "image": "https://new-sfeed.lovable.app/images/merck-moderna-intismeran-interpath-005-urothelial-cancer-december-2026.webp",
+  "tags": [
+    "intismeran联合Keytruda尿路上皮癌试验",
+    "默克",
+    "Moderna",
+    "INTerpath-005",
+    "膀胱癌",
+    "mRNA新抗原疗法"
+  ]
+}
