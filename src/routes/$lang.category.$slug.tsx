@@ -1,4 +1,5 @@
 import { Link, createFileRoute, notFound } from "@tanstack/react-router";
+import type { LinkHTMLAttributes } from "react";
 
 import { AdSlot } from "@/components/site/AdSlot";
 import { ArticleCard } from "@/components/site/ArticleCard";
@@ -28,13 +29,13 @@ export const Route = createFileRoute("/$lang/category/$slug")({
     const t = T[lang];
     const title = `${t.categories[category]} — ${t.siteName}`;
     const description = `${t.categories[category]}: ${t.siteDescription}`;
-    const links = [
+    const links: LinkHTMLAttributes<HTMLLinkElement>[] = [
       { rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}/category/${category}` },
       ...langAlternates((code) => `/${code}/category/${category}`),
     ];
     const firstImage = loaderData?.articles[0]?.image;
     if (firstImage?.startsWith("https://")) {
-      links.push({ rel: "preload", as: "image", href: firstImage, fetchpriority: "high" });
+      links.push({ rel: "preload", as: "image", href: firstImage, fetchPriority: "high", referrerPolicy: "no-referrer" });
     }
     return {
       meta: [
@@ -45,6 +46,12 @@ export const Route = createFileRoute("/$lang/category/$slug")({
         { property: "og:type", content: "website" },
         { property: "og:url", content: `https://new-sfeed.lovable.app/${lang}/category/${category}` },
         { name: "twitter:card", content: "summary_large_image" },
+        ...(firstImage?.startsWith("https://")
+          ? [
+              { property: "og:image", content: firstImage },
+              { name: "twitter:image", content: firstImage },
+            ]
+          : []),
       ],
       links,
       scripts: [

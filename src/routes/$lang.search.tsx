@@ -21,9 +21,17 @@ export const Route = createFileRoute("/$lang/search")({
         { name: "robots", content: "noindex, follow" },
         { property: "og:title", content: `${t.searchResults} — ${t.siteName}` },
         { property: "og:description", content: t.siteDescription },
+        { property: "og:type", content: "website" },
+        { name: "twitter:card", content: "summary_large_image" },
+        ...(firstImage?.startsWith("https://")
+          ? [
+              { property: "og:image", content: firstImage },
+              { name: "twitter:image", content: firstImage },
+            ]
+          : []),
       ],
       links: firstImage?.startsWith("https://")
-        ? [{ rel: "preload", as: "image", href: firstImage, fetchpriority: "high" }]
+        ? [{ rel: "preload", as: "image", href: firstImage, fetchPriority: "high" as const, referrerPolicy: "no-referrer" as const }]
         : [],
     };
   },

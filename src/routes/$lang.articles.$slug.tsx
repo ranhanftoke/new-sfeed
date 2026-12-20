@@ -82,7 +82,7 @@ export const Route = createFileRoute("/$lang/articles/$slug")({
       links: [
         { rel: "canonical", href: url },
         ...(article.image
-          ? [{ rel: "preload", as: "image", href: article.image, fetchpriority: "high" }]
+          ? [{ rel: "preload", as: "image", href: article.image, fetchPriority: "high" as const, referrerPolicy: "no-referrer" as const }]
           : []),
         // Articles exist in one language only (same slug in another language
         // would 404), so the alternates are self + x-default only — never

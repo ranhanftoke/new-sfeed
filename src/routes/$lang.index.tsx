@@ -1,4 +1,5 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
+import type { LinkHTMLAttributes } from "react";
 
 import { AdSlot } from "@/components/site/AdSlot";
 import { ArticleCard } from "@/components/site/ArticleCard";
@@ -11,7 +12,7 @@ export const Route = createFileRoute("/$lang/")({
     const lang = (isLang(params.lang) ? params.lang : "en") as Lang;
     const t = T[lang];
     const title = `${t.siteName} — ${t.tagline}`;
-    const links = [
+    const links: LinkHTMLAttributes<HTMLLinkElement>[] = [
       { rel: "canonical", href: `https://new-sfeed.lovable.app/${lang}` },
       ...langAlternates((code) => `/${code}`),
     ];
@@ -20,7 +21,8 @@ export const Route = createFileRoute("/$lang/")({
         rel: "preload",
         as: "image",
         href: loaderData.lead.image,
-        fetchpriority: "high",
+        fetchPriority: "high",
+        referrerPolicy: "no-referrer",
       });
     }
     return {
@@ -32,6 +34,12 @@ export const Route = createFileRoute("/$lang/")({
         { property: "og:type", content: "website" },
         { property: "og:url", content: `https://new-sfeed.lovable.app/${lang}` },
         { name: "twitter:card", content: "summary_large_image" },
+        ...(loaderData?.lead?.image?.startsWith("https://")
+          ? [
+              { property: "og:image", content: loaderData.lead.image },
+              { name: "twitter:image", content: loaderData.lead.image },
+            ]
+          : []),
       ],
       links,
       scripts: [
