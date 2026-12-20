@@ -237,11 +237,16 @@ function dateOf(item: Record<string, unknown>): { publishedAt: string; estimated
   return { publishedAt: parsed.toISOString(), estimated: false };
 }
 
-async function fetchFeed(url: string, lang: Lang, category: Category): Promise<Article[]> {
+async function fetchFeed(
+  url: string,
+  lang: Lang,
+  category: Category,
+  timeoutMs: number,
+): Promise<Article[]> {
+  if (timeoutMs < 50) return [];
   const controller = new AbortController();
-  // Keep a slow upstream feed from holding the first server-rendered page open.
-  // Other feeds and the bundled article archive still provide results if one stalls.
-  const timer = setTimeout(() => controller.abort(), 1800);
+  // A single slow publisher must never hold the whole page open.
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
     const res = await fetch(url, {
       signal: controller.signal,

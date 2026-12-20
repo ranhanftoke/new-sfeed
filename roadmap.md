@@ -1,5 +1,7 @@
 # Current Work
 
+- [ ] Improve real-visitor speed: cap RSS wait time and concurrency, cache public responses at the CDN, serve responsive lead images, and verify desktop/mobile pages in all three languages.
+
 - [x] Verify current performance evidence, repair image-preload build errors, and check home/category/search/article pages in all three languages in the browser.
 
 - [x] Complete the Google News sitemap and visible/structured breadcrumbs for article and category pages; verify routes and sitemap output.

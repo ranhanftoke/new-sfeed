@@ -1,4 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
+import { setResponseHeader } from "@tanstack/react-start/server";
 
 import { CATEGORIES, isCategory, isLang, type Category, type Lang } from "./i18n";
 import type {

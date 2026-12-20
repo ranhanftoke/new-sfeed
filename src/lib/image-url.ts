@@ -24,3 +24,29 @@ export function absoluteImageUrl(image: string | null | undefined): string | nul
     ? `https://new-sfeed.lovable.app${normalized}`
     : normalized;
 }
+
+export const LEAD_IMAGE_SIZES = "(min-width: 1280px) 720px, (min-width: 1024px) 62vw, 100vw";
+export const CARD_IMAGE_SIZES = "(min-width: 1280px) 360px, (min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw";
+export const ARTICLE_IMAGE_SIZES = "(min-width: 1280px) 840px, (min-width: 1024px) 72vw, 100vw";
+
+/**
+ * BBC's image CDN supports the same asset at several exact widths. Supplying
+ * those variants lets phones download a small image while large, high-DPR
+ * screens still receive a sharp one. Unknown or signed CDNs stay untouched.
+ */
+export function responsiveImageSrcSet(image: string | null | undefined): string | undefined {
+  if (!image) return undefined;
+  const modern = /^(https:\/\/ichef\.bbci\.co\.uk\/(?:ace|news)\/(?:standard|ws)\/)\d+(\/.*)$/i.exec(image);
+  if (modern) {
+    return [480, 800, 1200]
+      .map((width) => `${modern[1]}${width}${modern[2]} ${width}w`)
+      .join(", ");
+  }
+  const legacy = /^(https:\/\/ichef\.bbci\.co\.uk\/images\/ic\/)\d+x\d+(\/.*)$/i.exec(image);
+  if (legacy) {
+    return [480, 800, 1200]
+      .map((width) => `${legacy[1]}${width}x${Math.round(width * 9 / 16)}${legacy[2]} ${width}w`)
+      .join(", ");
+  }
+  return undefined;
+}

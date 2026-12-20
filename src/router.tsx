@@ -9,7 +9,11 @@ export const getRouter = () => {
     routeTree,
     context: { queryClient },
     scrollRestoration: true,
-    defaultPreloadStaleTime: 0,
+    // Keep recently viewed news in the router during short browsing sessions;
+    // the server/CDN still refreshes public pages every few minutes.
+    defaultStaleTime: 60_000,
+    defaultPreloadStaleTime: 60_000,
+    defaultGcTime: 5 * 60_000,
   });
 
   return router;
